@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2>Cleaning Schedules</h2>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Client</th>
+                <th>Service Type</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for schedule in schedules %}
+            <tr>
+                <td>{{ forloop.counter }}</td>
+                <td>{{ schedule.name }}</td>
+                <td>{{ schedule.service_type }}</td>
+                <td>{{ schedule.date }}</td>
+                <td>{{ schedule.time }}</td>
+                <td>
+                    <span class="badge {% if schedule.status == 'Pending' %}bg-warning{% elif schedule.status == 'Completed' %}bg-success{% else %}bg-danger{% endif %}">
+                        {{ schedule.status }}
+                    </span>
+                </td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="6" class="text-center">No cleaning schedules available.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

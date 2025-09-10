@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="content">
+    <div class="card">
+        <h2>Manage Clients</h2>
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Phone</th>
+                    <th>Services</th>
+                    <th>Address</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for client in clients %}
+                <tr>
+                    <td>{{ client.name }}</td>
+                    <td>{{ client.phone }}</td>
+                    <td>{{ client.services }}</td>
+                    <td>{{ client.address }}</td>
+                    <td>{{ client.email }}</td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="5">No clients found.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

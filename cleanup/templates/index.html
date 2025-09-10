@@ -1,0 +1,599 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>EcoFresh Cleaners</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+ 
+    <link rel="stylesheet" href="../static/css/animate.css">
+    
+    <link rel="stylesheet" href="../static/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="../static/css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="../static/css/magnific-popup.css">
+
+    <link rel="stylesheet" href="../static/css/flaticon.css">
+    <link rel="stylesheet" href="../static/css/style.css">
+  </head>
+  <body>
+  	<div class="wrap">
+		<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+	    <div class="container">
+	    	<a class="navbar-brand" href="index.html">EcoFresh<span>Cleaners</span></a>
+	      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="fa fa-bars"></span> Menu
+	      </button>
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav ml-auto">
+	        	<li class="nav-item active"><a href="#" class="nav-link">Home</a></li>
+	        	<li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+	        	<li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+	        	<li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+	            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="{% url 'manager' %}" class="nav-link">Admin</a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+    <!-- END nav -->
+    <div class="hero-wrap js-fullheight" style="background-image: url('../static/images/bg_1.jpg');" data-stellar-background-ratio="0.5">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="row no-gutters slider-text js-fullheight align-items-center justify-content-start" data-scrollax-parent="true">
+          <div class="col-md-6 ftco-animate">
+          	<h2 class="subheading">Leave the house cleaning chores to us</h2>
+          	<h1 class="mb-4">Let us do the dirty work, so you don't have to.</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <section class="ftco-section ftco-no-pt ftco-no-pb">
+    	<div class="container">
+    		<div class="row d-flex no-gutters">
+    			<div class="col-md-6 d-flex">
+    				<div class="img d-flex align-items-center justify-content-center py-5 py-md-0" style="background-image:url(../static/images/about.jpg);">
+    					<div class="time-open-wrap">
+    						<div class="desc p-4">
+		    					<h2>Business Hours</h2>
+			              <div class="opening-hours">
+			              	<h4>Opening Days:</h4>
+			              	<p class="pl-3">
+			              		<span><strong>Monday – Friday:</strong> 9am to 8pm</span>
+			              		<span><strong>Saturday :</strong> 9am to 5pm</span>
+			              	</p>
+			              	<h4>Vacations:</h4>
+			              	<p class="pl-3">
+			              		<span>All Sunday Days</span>
+			              		<span>All Official Holidays</span>
+			              	</p>
+			              </div>
+		    				</div>
+								<div class="desc p-4 bg-secondary">
+									<h3 class="heading">For Emergency Cases</h3>
+									<span class="phone">(+254) 123 456 789</span>
+								</div>
+    					</div>
+    				</div>
+    			</div>
+    			<div class="col-md-6 pl-md-5 pt-md-5">
+    				<div class="row justify-content-start py-5">
+		          <div class="col-md-12 heading-section ftco-animate">
+		          	<span class="subheading">Welcome to Cleaning Company</span>
+		            <h2 class="mb-4">Let's make you fresher than ever</h2>
+		            <p>Tired of spending your valuable time scrubbing, dusting, and mopping? Let EcoFresh Cleaners take the stress out of cleaning! We provide top-quality, reliable, and affordable cleaning services that leave your home or business spotless and refreshed. Our trained professionals use the best eco-friendly products and cutting-edge techniques to ensure every surface sparkles. Whether you need a one-time deep clean or regular maintenance, we customize our services to fit your needs. Experience the joy of a cleaner, healthier space—book with us today and let the shine begin!</p>
+		          </div>
+		        </div>
+						<div class="row ftco-counter py-5" id="section-counter">
+		          <div class="col-md-6 col-lg-4 d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18">
+		              <div class="text">
+		                <strong class="number" data-number="45">0</strong>
+		              </div>
+		              <div class="text">
+		              	<span>Years of <br>Experience</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md-6 col-lg-4 d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18">
+		              <div class="text">
+		                <strong class="number" data-number="2342">0</strong>
+		              </div>
+		              <div class="text">
+		              	<span>Happy <br>Customers</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md-6 col-lg-4 d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18">
+		              <div class="text">
+		                <strong class="number" data-number="30">0</strong>
+		              </div>
+		              <div class="text">
+		              	<span>Buildings <br>Cleaned</span>
+		              </div>
+		            </div>
+		          </div>
+		        </div>
+	        </div>
+        </div>
+    	</div>
+    </section>
+
+    <section class="ftco-section" id="services">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5 mb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+          	<span class="subheading">Services</span>
+            <h2>How We Work</h2>
+          </div>
+        </div>
+    		<div class="row">
+          <div class="col-md-6 col-lg-4 services ftco-animate">
+            <div class="d-block d-flex">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-workplace"></span>
+              </div>
+              <div class="media-body pl-3">
+                <h3 class="heading">Office Cleaning</h3>
+                <p>A clean office isn’t just about appearances—it boosts productivity, enhances employee well-being, and creates a lasting impression on clients.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 services ftco-animate">
+          	<div class="d-block d-flex">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-pool"></span>
+              </div>
+              <div class="media-body pl-3">
+                <h3 class="heading">Pool Cleaning</h3>
+                <p>Keep your pool crystal clear and swim-ready with EcoFresh Cleaners! Our expert pool cleaning services ensure sparkling, debris-free water with perfectly balanced chemicals for a safe and refreshing swim.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 services ftco-animate">
+            <div class="d-block d-flex">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-rug"></span>
+              </div>
+              <div class="media-body pl-3">
+                <h3 class="heading">Carpet Cleaning</h3>
+                <p>Revive your carpets with Us! Our professional carpet cleaning service removes deep-seated dirt, stains, and allergens, leaving your carpets fresh, soft, and like new</p>
+              </div>
+            </div> 
+          </div>
+
+          <div class="col-md-6 col-lg-4 services ftco-animate">
+          	<div class="d-block d-flex">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-kitchen"></span>
+              </div>
+              <div class="media-body pl-3">
+                <h3 class="heading">Kitchen Cleaning</h3>
+                <p>Your kitchen is the heart of your home—keep it fresh, spotless, and germ-free with our expert kitchen cleaning services! We tackle grease, grime, and stains, ensuring your countertops, appliances, and floors shine like new</p>
+              </div>
+            </div> 
+          </div>
+
+          <div class="col-md-6 col-lg-4 services ftco-animate">
+            <div class="d-block d-flex">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-garden"></span>
+              </div>
+              <div class="media-body pl-3">
+                <h3 class="heading">Garden Cleaning</h3>
+                <p>Is your garden looking overgrown and messy? Let us bring it back to life! Our expert garden cleaning services remove weeds, fallen leaves, and debris, leaving your outdoor space neat, fresh, and inviting</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 services ftco-animate">
+          	<div class="d-block d-flex">
+              <div class="icon d-flex justify-content-center align-items-center">
+            		<span class="flaticon-balcony"></span>
+              </div>
+              <div class="media-body pl-3">
+                <h3 class="heading">Window Cleaning</h3>
+                <p>Let the sunshine in with our professional window cleaning services! We remove dirt, streaks, and grime to give you crystal-clear windows that enhance your view and brighten your space.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+    	</div>
+    </section>
+
+    <section class="ftco-section ftco-no-pt">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12 col-lg-3 pr-md-4 pb-lg-0 pb-4">
+						<div class="heading-section ftco-animate text-center text-lg-left">
+	          	<span class="subheading">Team &amp; Staff</span>
+	            <h2>Our Team</h2>
+	            <p>Our cleaning staff is the heart of our business—dedicated, trained, and committed to delivering top-quality results. Each team member is carefully vetted, professionally trained, and passionate about creating spotless, hygienic spaces</p>
+	          </div>
+					</div>
+					<div class="col-md-4 col-lg-3 ftco-animate d-flex">
+						<div class="staff">
+							<div class="img-wrap d-flex align-items-stretch">
+								<div class="img align-self-stretch" style="background-image: url(../static/images/1staff.jpg);"></div>
+							</div>
+							<div class="text pt-3 px-3 pb-4 text-center">
+								<h3>Jane Wilson</h3>
+								<span class="position mb-2">Manager</span>
+								<div class="faded">
+									<ul class="ftco-social text-center">
+		                <li class="ftco-animate"><a href="#" class="d-flex align-items-center justify-content-center"><span class="fa fa-instagram"></span></a></li>
+		              </ul>
+	              </div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4 col-lg-3 ftco-animate d-flex">
+						<div class="staff">
+							<div class="img-wrap d-flex align-items-stretch">
+								<div class="img align-self-stretch" style="background-image: url(../static/images/3staff.jpg);"></div>
+							</div>
+							<div class="text pt-3 px-3 pb-4 text-center">
+								<h3>John Doe</h3>
+								<span class="position mb-2">Head of Pool Cleaners</span>
+								<div class="faded">
+									<ul class="ftco-social text-center">
+		                <li class="ftco-animate"><a href="#" class="d-flex align-items-center justify-content-center"><span class="fa fa-instagram"></span></a></li>
+		              </ul>
+	              </div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-4 col-lg-3 ftco-animate d-flex">
+						<div class="staff">
+							<div class="img-wrap d-flex align-items-stretch">
+								<div class="img align-self-stretch" style="background-image: url(../static/images/2staff.jpg);"></div>
+							</div>
+							<div class="text pt-3 px-3 pb-4 text-center">
+								<h3>Alice Jean</h3>
+								<span class="position mb-2">Head of other Services</span>
+								<div class="faded">
+									<ul class="ftco-social text-center">
+		                <li class="ftco-animate"><a href="#" class="d-flex align-items-center justify-content-center"><span class="fa fa-instagram"></span></a></li>
+		              </ul>
+	              </div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+    <section class="ftco-section testimony-section ftco-bg-dark">
+      <div class="container">
+        <div class="row justify-content-center pb-5 mb-3">
+          <div class="col-md-7 heading-section heading-section-white text-center ftco-animate">
+          	<span class="subheading">Testimonies</span>
+            <h2>Happy Customer</h2>
+          </div>
+        </div>
+        <div class="row ftco-animate">
+          <div class="col-md-12">
+            <div class="carousel-testimony owl-carousel ftco-owl">
+              <div class="item">
+                <div class="testimony-wrap py-4">
+                	<div class="icon d-flex align-items-center justify-content-center"><span class="fa fa-quote-right"></span></div>
+                  <div class="text">
+                  	<div class="d-flex align-items-center mb-4">
+                    	<div class="user-img" style="background-image: url(../static/images/person_1.jpg)"></div>
+                    	<div class="pl-3">
+		                    <p class="name">Roger Scott</p>
+		                    <span class="position">Client</span>
+		                  </div>
+	                  </div>
+                    <p class="mb-1">EcoFresh Cleaners transformed my home! Their team was punctual, professional, and left every corner spotless—all while using eco-friendly products. I love knowing my family is safe from harsh chemicals. Highly recommend!</p>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap py-4">
+                	<div class="icon d-flex align-items-center justify-content-center"><span class="fa fa-quote-right"></span></div>
+                  <div class="text">
+                  	<div class="d-flex align-items-center mb-4">
+                    	<div class="user-img" style="background-image: url(../static/images/person_2.jpg)"></div>
+                    	<div class="pl-3">
+		                    <p class="name">James Madison</p>
+		                    <span class="position">Client</span>
+		                  </div>
+	                  </div>
+                    <p class="mb-1">Reliable, thorough, and truly green! EcoFresh Cleaners made my office feel fresh and inviting. Their attention to detail is unmatched. I’ll definitely be booking again!</p>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap py-4">
+                	<div class="icon d-flex align-items-center justify-content-center"><span class="fa fa-quote-right"></span></div>
+                  <div class="text">
+                  	<div class="d-flex align-items-center mb-4">
+                    	<div class="user-img" style="background-image: url(../static/images/person_3.jpg)"></div>
+                    	<div class="pl-3">
+		                    <p class="name">Emily Burn</p>
+		                    <span class="position">Client</span>
+		                  </div>
+	                  </div>
+                    <p class="mb-1">EcoFresh Cleaners exceeded my expectations! My house has never felt so fresh and clean, and I love that they use environmentally friendly products. I’ll definitely be a repeat customer!</p>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap py-4">
+                	<div class="icon d-flex align-items-center justify-content-center"><span class="fa fa-quote-right"></span></div>
+                  <div class="text">
+                  	<div class="d-flex align-items-center mb-4">
+                    	<div class="user-img" style="background-image: url(../static/images/person_1.jpg)"></div>
+                    	<div class="pl-3">
+		                    <p class="name">John Doe</p>
+		                    <span class="position">Client</span>
+		                  </div>
+	                  </div>
+                    <p class="mb-1">Finding a reliable cleaning service was tough, but EcoFresh Cleaners made it easy. They’re professional, efficient, and my home smells amazing after every visit!</p>
+                  </div>
+                </div>
+              </div>
+              <div class="item">
+                <div class="testimony-wrap py-4">
+                	<div class="icon d-flex align-items-center justify-content-center"><span class="fa fa-quote-right"></span></div>
+                  <div class="text">
+                  	<div class="d-flex align-items-center mb-4">
+                    	<div class="user-img" style="background-image: url(../static/images/person_2.jpg)"></div>
+                    	<div class="pl-3">
+		                    <p class="name">Sophia Whitney</p>
+		                    <span class="position">Client</span>
+		                  </div>
+	                  </div>
+                    <p class="mb-1">EcoFresh Cleaners is the best! They left my office spotless without any harsh chemical smells. I appreciate their attention to detail and eco-friendly approach!</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+		
+		<section class="ftco-section ftco-no-pb" id="portfolio">
+			<div class="container">
+				<div class="row justify-content-center pb-5 mb-3">
+          <div class="col-md-12 heading-section  text-center ftco-animate">
+          	<span class="subheading">Our Project</span>
+            <h2>We have done many latest cleaning project</h2>
+          </div>
+        </div>
+				<div class="row">
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-1.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-2.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-3.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-4.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-5.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-6.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-7.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 ftco-animate">
+            <div class="work img d-flex align-items-center" style="background-image: url(../static/images/work-8.jpg);">
+            	<div class="desc w-100 px-4 text-center pt-5 mt-5">
+	              <div class="text w-100 mb-3 mt-4">
+	              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+			</div>
+		</section>	
+
+    <section class="ftco-section bg-light">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5 mb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+          	<span class="subheading mb-3">Price &amp; Plans</span>
+            <h2>Choose Your Perfect Plans</h2>
+          </div>
+        </div>
+    		<div class="row">
+    			<div class="col-md-6 col-lg-3 ftco-animate">
+	          <div class="block-7">
+	            <div class="text-center">
+	            	<div class="icon d-flex align-items-center justify-content-center"><span class="fa flaticon-sprayer"></span></div>
+	            	<h4 class="heading-2">OFFICE </h4>
+		            <span class="price"><sup>Ksh.</sup> <span class="number">1500</span></span>
+		            
+		            <ul class="pricing-text mb-5">
+		              <li><span class="fa fa-check mr-2"></span>Vacuuming</li>
+		              <li><span class="fa fa-check mr-2"></span>Window cleaning</li>
+                        <li><span class="fa fa-check mr-2"></span>washroom cleaning</li>
+                        <li><span class="fa fa-check mr-2"></span>Kitchenette</li>
+		            </ul>
+
+		            <a href="{% url 'register' %}" class="btn btn-primary px-4 py-3">Get Started</a>
+	            </div>
+	          </div>
+	        </div>
+	        <div class="col-md-6 col-lg-3 ftco-animate">
+	          <div class="block-7 active">
+	            <div class="text-center">
+	            <div class="icon d-flex align-items-center justify-content-center"><span class="fa flaticon-vacuum-cleaner"></span></div>
+            	<h4 class="heading-2">Standard</h4>
+	            <span class="price"><sup>Ksh.</sup> <span class="number">1000</span></span>
+	            
+	            <ul class="pricing-text mb-5">
+		              <li><span class="fa fa-check mr-2"></span>Bedrooms cleaning</li>
+		              <li><span class="fa fa-check mr-2"></span>Vacuuming</li>
+		              <li><span class="fa fa-check mr-2"></span>Living-room cleaning</li>
+		            </ul>
+
+	            <a href="{% url 'register' %}" class="btn btn-primary px-4 py-3">Get Started</a>
+	            </div>
+	          </div>
+	        </div>
+	        <div class="col-md-6 col-lg-3 ftco-animate">
+	          <div class="block-7">
+	            <div class="text-center">
+	            	<div class="icon d-flex align-items-center justify-content-center"><span class="fa flaticon-tap"></span></div>
+            	<h4 class="heading-2">Premium</h4>
+	            <span class="price"><sup>Ksh.</sup> <span class="number">1500</span></span>
+	            
+	            <ul class="pricing-text mb-5">
+		              <li><span class="fa fa-check mr-2"></span>Bedrooms cleaning</li>
+		              <li><span class="fa fa-check mr-2"></span>Vacuuming</li>
+		              <li><span class="fa fa-check mr-2"></span>Bathroom cleaning</li>
+		              <li><span class="fa fa-check mr-2"></span>Living-room cleaning</li>
+		            </ul>
+
+	            <a href="{% url 'register' %}" class="btn btn-primary px-4 py-3">Get Started</a>
+	            </div>
+	          </div>
+	        </div>
+	        <div class="col-md-6 col-lg-3 ftco-animate">
+	          <div class="block-7">
+	            <div class="text-center">
+	            	<div class="icon d-flex align-items-center justify-content-center"><span class="fa flaticon-cleaning"></span></div>
+            	<h4 class="heading-2">Platinum</h4>
+	            <span class="price"><sup>Ksh.</sup> <span class="number">2000</span></span>
+	            
+	            <ul class="pricing-text mb-5">
+		              <li><span class="fa fa-check mr-2"></span>Bedroom cleaning</li>
+		              <li><span class="fa fa-check mr-2"></span>Vacuuming</li>
+		              <li><span class="fa fa-check mr-2"></span>Bathroom cleaning</li>
+		              <li><span class="fa fa-check mr-2"></span>Mirror cleaning</li>
+		              <li><span class="fa fa-check mr-2"></span>Living-room cleaning</li>
+                      <li><span class="fa fa-check mr-2"></span>Pool cleaning</li>
+		            </ul>
+
+	            <a href="{% url 'register' %}" class="btn btn-primary px-4 py-3">Get Started</a>
+	            </div>
+	          </div>
+	        </div>
+	      </div>
+    	</div>
+    </section>
+
+
+    <footer class="footer ftco-section">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-6 col-lg-3 mb-4 mb-md-0">
+						<h2 class="footer-heading">EcoFresh Cleaners</h2>
+						<p>EcoFresh Cleaners is your trusted partner for a spotless home or office, combining top-tier cleaning with eco-friendly products. Our trained professionals ensure every space shines while keeping your health and the environment in mind. With a commitment to reliability, quality, and green cleaning solutions, we guarantee a fresh, toxin-free space you can feel good about. Choose EcoFresh Cleaners for a cleaner, healthier tomorrow!</p>
+						<ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-4">
+              <li class="ftco-animate"><a href="#"><span class="fa fa-instagram"></span></a></li>
+            </ul>
+					</div>
+
+					<div class="col-md-6 col-lg-3 pl-lg-5 mb-4 mb-md-0">
+						<h2 class="footer-heading">Quick Links</h2>
+						<ul class="list-unstyled">
+              <li><a href="#home" class="py-1 d-block">Home</a></li>
+              <li><a href="#about" class="py-1 d-block">About</a></li>
+              <li><a href="#services" class="py-1 d-block">Services</a></li>
+              <li><a href="#contact" class="py-1 d-block">Contact</a></li>
+            </ul>
+					</div>
+					<div class="col-md-6 col-lg-3 mb-4 mb-md-0",id="contact">
+						<h2 class="footer-heading">Have a Question?</h2>
+						<div class="block-23 mb-3">
+              <ul>
+                <li><span class="icon fa fa-map-marker"></span><span class="text">203 Dedan Kimathi Street, Nairobi, Kenya.</span></li>
+                <li><a href="#"><span class="icon fa fa-phone"></span><span class="text">+254 123 456 789</span></a></li>
+                <li><a href="#"><span class="icon fa fa-paper-plane"></span><span class="text">info@ecofresh.com</span></a></li>
+              </ul>
+            </div>
+					</div>
+				</div>
+
+				<div class="row mt-5">
+          <div class="col-md-12 text-center">
+
+            <p class="copyright"><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib.com</a>
+  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+          </div>
+        </div>
+			</div>
+		</footer>
+    
+  
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="../static/js/jquery.min.js"></script>
+  <script src="../static/js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="../static/js/popper.min.js"></script>
+  <script src="../static/js/bootstrap.min.js"></script>
+  <script src="../static/js/jquery.easing.1.3.js"></script>
+  <script src="../static/js/jquery.waypoints.min.js"></script>
+  <script src="../static/js/jquery.stellar.min.js"></script>
+  <script src="../static/js/jquery.animateNumber.min.js"></script>
+  <script src="../static/js/owl.carousel.min.js"></script>
+  <script src="../static/js/jquery.magnific-popup.min.js"></script>
+  <script src="../static/js/scrollax.min.js"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+  <script src="../static/js/google-map.js"></script>
+  <script src="../static/js/main.js"></script>
+  </div>
+  </body>
+{% endblock %}
+</html>
